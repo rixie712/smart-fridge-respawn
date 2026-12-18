@@ -13,6 +13,9 @@ LINE = (
 
 
 def main() -> None:
+    # Guard edit in the submit session: the fourth opening and the
+    # respawn expectation are the punchline, so pin both in place.
+    assert LINE == LINE.strip() and "four times" in LINE and "respawn" in LINE
     assert "\n" not in LINE and len(LINE) <= 280, len(LINE)
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as fh:
