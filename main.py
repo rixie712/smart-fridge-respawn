@@ -1,4 +1,4 @@
-"""Smart Fridge Judges You entry, first draft after team review.
+"""Smart Fridge Judges You entry, revised after team review.
 
 Family group-chat voice, fourth opening at 2 AM, same empty shelf:
 the respawn expectation is the relatable punchline.
